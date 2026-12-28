@@ -68,6 +68,40 @@ python main.py
 - screenshots/ — графіки та результати виконання.
 - README.md — опис лабораторної роботи.
 
+## Графічні результати
+
+### Еталонні функції
+
+![Еталонні функції](screenshots/reference_functions.png)
+
+### Feed Forward — 10 нейронів
+
+![Feed Forward 10](screenshots/feed_forward_10.png)
+
+### Feed Forward — 20 нейронів
+
+![Feed Forward 20](screenshots/feed_forward_20.png)
+
+### Cascade Forward — 20 нейронів
+
+![Cascade Forward 20](screenshots/cascade_forward_20.png)
+
+### Cascade Forward — два шари по 10 нейронів
+
+![Cascade Forward 2x10](screenshots/cascade_forward_2x10.png)
+
+### Elman — 15 нейронів
+
+![Elman 15](screenshots/elman_15.png)
+
+### Elman — три шари по 5 нейронів
+
+![Elman 3x5](screenshots/elman_3x5.png)
+
+### Порівняння похибок нейронних мереж
+
+![Порівняння похибок](screenshots/comparison_errors.png)
+
 ## Висновки
 
 Найкращий результат продемонструвала нейронна мережа Elman з одним прихованим шаром та 15 нейронами. Середня відносна похибка на тестовій вибірці становить 5.2591%.
